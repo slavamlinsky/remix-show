@@ -22,7 +22,7 @@ export function meta({ data }: { data: any }) {
   ];
 }
 
-export async function loader({ params }: { params: any }) {
+export async function loader({ params }: { params: { id: string } }) {
   const conn = await connectToDatabase();
   const User = conn.model("User", UserSchema, "users");
 
@@ -74,7 +74,7 @@ export default function UserDetailPage() {
         <img
           src={user.avatar}
           alt={user.name}
-          className="w-48 h-48 rounded-full object-cover p-2 bg-gradient-to-b from-orange-500 to-orange-300"
+          className="w-48 h-48 rounded-full object-cover p-2 bg-gradient-to-b from-green-500 to-green-300"
         />
       ) : (
         <div className="w-48 h-48 rounded-full bg-blue-500 flex items-center justify-center text-white text-4xl font-bold">
