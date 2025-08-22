@@ -33,7 +33,7 @@ export default function UserCard({
         : "bg-yellow-400";
 
   return (
-    <div className="bg-gradient-to-br from-white via-gray-50 to-white shadow-md rounded-xl p-4 max-w-sm w-full mx-auto mb-4 transform hover:scale-105 transition-transform duration-300 hover:shadow-xl flex items-center gap-4">
+    <div className="bg-gradient-to-br from-yellow-100 via-gray-50 to-yellow-50 shadow-md rounded-xl p-4 max-w-sm w-full mx-auto mb-4 transform hover:scale-105 transition-transform duration-300 hover:shadow-xl flex items-center gap-4">
       {/* Avatar */}
       <Link
         to={`/users/${id}`}
